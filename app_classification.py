@@ -86,9 +86,3 @@ if submitted:
         },
         hide_index=True,
     )
-
-st.caption(
-    f"Logistic regression, the classifier selected by cross-validation in the team notebook, "
-    f"trained on {train_rows} player-maps from {train_matches} matches with official "
-    "HLTV Rating 3.0 labels. Team KAD, I320D Applied Machine Learning."
-)
